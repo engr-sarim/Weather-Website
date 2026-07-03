@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan Weather Forecast Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <header class="navbar">
+            <div class="logo-area">
+                <i class="fa-solid fa-cloud-sun-rain logo-icon"></i>
+                <h2>Weather App</h2>
+            </div>
+            
+            <form class="search-bar" id="weather-form">
+                <input type="text" id="city-input" placeholder="Search city (Lahore, Karachi...)..." required>
+                <button type="submit" id="search-btn" class="btn-search">Search</button>
+            </form>
+
+            <button type="button" class="location-btn">
+                <i class="fa-solid fa-crosshairs"></i>
+            </button>
+        </header>
+
+        <main class="weather-dashboard">
+            
+            <div class="hero-section">
+                <div class="current-weather-info">
+                    <h1 class="city-name" id="display-city">Lahore</h1>
+                    <p class="country-name">Pakistan</p>
+                    <p class="date-time" id="display-date">Loading date and time...</p>
+                    
+                    <div class="temp-condition">
+                        <span class="main-temp" id="display-temp">--°C</span>
+                        <div class="condition-label">
+                            <i class="fa-solid fa-cloud-sun"></i>
+                            <span id="display-condition">Loading status...</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="weather-illustration">
+                    <i class="fa-solid fa-cloud-sun big-icon"></i>
+                </div>
+            </div>
+
+            <section class="details-grid">
+                
+                <div class="detail-card">
+                    <i class="fa-solid fa-temperature-half"></i>
+                    <div>
+                        <p class="label">Feels Like</p>
+                        <p class="value" id="val-feels-like">--°C</p>
+                    </div>
+                </div>
+                
+                <div class="detail-card">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <p class="label">Humidity</p>
+                        <p class="value" id="val-humidity">--%</p>
+                    </div>
+                </div>
+                
+                <div class="detail-card">
+                    <i class="fa-solid fa-wind"></i>
+                    <div>
+                        <p class="label">Wind Speed</p>
+                        <p class="value" id="val-wind">-- km/h</p>
+                    </div>
+                </div>
+                
+                <div class="detail-card">
+                    <i class="fa-solid fa-eye"></i>
+                    <div>
+                        <p class="label">Visibility</p>
+                        <p class="value" id="val-visibility">-- km</p>
+                    </div>
+                </div>
+                
+                <div class="detail-card">
+                    <i class="fa-solid fa-gauge"></i>
+                    <div>
+                        <p class="label">Pressure</p>
+                        <p class="value" id="val-pressure">-- hPa</p>
+                    </div>
+                </div>
+                
+            </section>
+
+            <section class="forecast-section">
+                <h3>7-Day Forecast</h3>
+                <div class="forecast-grid">
+                    <div class="forecast-day">
+                        <p class="day">Mon</p>
+                        <i class="fa-solid fa-cloud-sun forecast-icon"></i>
+                        <p class="high-temp">32°</p><p class="low-temp">22°</p>
+                    </div>
+                    <div class="forecast-day">
+                        <p class="day">Tue</p>
+                        <i class="fa-solid fa-cloud-showers-heavy forecast-icon"></i>
+                        <p class="high-temp">30°</p><p class="low-temp">21°</p>
+                    </div>
+                    <div class="forecast-day">
+                        <p class="day">Wed</p>
+                        <i class="fa-solid fa-cloud-bolt forecast-icon"></i>
+                        <p class="high-temp">28°</p><p class="low-temp">20°</p>
+                    </div>
+                    <div class="forecast-day">
+                        <p class="day">Thu</p>
+                        <i class="fa-solid fa-sun forecast-icon"></i>
+                        <p class="high-temp">31°</p><p class="low-temp">21°</p>
+                    </div>
+                    <div class="forecast-day">
+                        <p class="day">Fri</p>
+                        <i class="fa-solid fa-cloud forecast-icon"></i>
+                        <p class="high-temp">29°</p><p class="low-temp">20°</p>
+                    </div>
+                    <div class="forecast-day">
+                        <p class="day">Sat</p>
+                        <i class="fa-solid fa-cloud-sun-rain forecast-icon"></i>
+                        <p class="high-temp">27°</p><p class="low-temp">19°</p>
+                    </div>
+                    <div class="forecast-day">
+                        <p class="day">Sun</p>
+                        <i class="fa-solid fa-sun forecast-icon"></i>
+                        <p class="high-temp">30°</p><p class="low-temp">21°</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="update-footer">
+                <p><i class="fa-solid fa-arrows-rotate"></i> Updated just now</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
